@@ -1,0 +1,41 @@
+{
+  "total": 7654,
+  "curated": 1397,
+  "products": 10236,
+  "productsWikidata": 91,
+  "companies": 7036,
+  "skipped": 18674,
+  "bySource": {
+    "curated": 1397,
+    "wikidata": 6577,
+    "wikipedia": 3663,
+    "osm-nsi": 1373,
+    "osm-shop": 183
+  },
+  "tiers": {
+    "luxury": 553,
+    "designer": 190,
+    "street": 220,
+    "outdoor": 203,
+    "sports": 415,
+    "golf": 46,
+    "trad": 202,
+    "denim": 103,
+    "work": 35,
+    "select": 162,
+    "dept": 158,
+    "casual": 3085,
+    "suit": 81,
+    "fast": 90,
+    "kids": 165,
+    "kidsfast": 22,
+    "other": 1924
+  },
+  "tierSources": {
+    "curated": 1397,
+    "keyword": 4312,
+    "default": 1924,
+    "parent": 21
+  },
+  "builtAt": "2026-11-17T15:12:56.413Z"
+}

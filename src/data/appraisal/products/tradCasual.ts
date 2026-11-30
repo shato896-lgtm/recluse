@@ -1,0 +1,52 @@
+// トラッド・ヨーロッパの定番、サーフ、アメリカのカジュアル、SBダンク、タグの年代。書式は index.ts の説明どおり。
+export const G_TRAD_CASUAL: string[] = [
+  // ---------------- イギリス・フランスの定番
+  'Barbour|ジャケット|1894〜現在|1.3|バブアーのオイルドジャケット（追加）|Border/ボーダー;Transport/トランスポート;Spey/スペイ;Ashby/アシュビー;Durham/ダーラム;Northumbria/ノーザンブリア;Gamefair/ゲームフェア;Solway Zipper/ソルウェイジッパー;Moorland/ムーアランド;Liddesdale/リッズデール;International/インターナショナル;3ワラント;2ワラント;1ワラント',
+  'Traditional Weatherwear|コート|1982〜現在|1.2|トラディショナルウェザーウェアの定番|Malton/マルトン;Selby/セルビー;Waverly/ウェーバリー;Arkley/アークリー',
+  'MACKINTOSH|コート|1823〜現在|1.3|マッキントッシュの定番|Dunkeld/ダンケルド;Dunoon/ダヌーン;ゴム引きコート;Mackintosh Philosophy',
+  'GLOVERALL|コート|1951〜現在|1.2|グローバーオールの定番|Monty/モンティ;ダッフルコート;ピーコート',
+  'NIGEL CABOURN|ジャケット|1970s〜現在|1.3|ナイジェルケーボンの定番|Cameraman Jacket/カメラマンジャケット;Everest Parka;Mallory Jacket;Army Cargo Pant;Lybro;Authentic Line',
+  'SAINT JAMES|その他|1889〜現在|1.1|セントジェームスの定番|Ouessant/ウェッソン;Guildo/ギルド;Meridien/メリディアン;Minquiers/ミンクイエ',
+  'ORCIVAL|その他|1939〜現在|1|オーシバルの定番|バスクシャツ;ボートネック;ボーダー カットソー',
+  'Le minor|その他|1936〜現在|1|ルミノアの定番|バスクシャツ;マリニエール',
+  'ARMOR LUX|その他|1938〜現在|1|アルモーリュックスの定番|マリニエール;フィッシャーマン スモック',
+  'SUNSPEL|その他|1860〜現在|1.1|サンスペルの定番|Riviera Polo/リビエラポロ;Classic Crew Neck T;Q82',
+  'JOHN SMEDLEY|ニット|1784〜現在|1.1|ジョンスメドレーの定番|Sea Island Cotton/シーアイランドコットン;Extra Fine Merino;ニットポロ;カーディガン',
+  'Kamakura Shirts|シャツ|1993〜現在|1|鎌倉シャツの定番|Maker\'s Shirt;Vintage Ivy;ドレスシャツ;ニットタイ',
+  "DRAKE'S|その他|1977〜現在|1.1|ドレイクスの定番|Knitted Tie/ニットタイ;Silk Tie;Oxford Shirt;Games Blazer",
+  'Paul Smith|その他|1970〜現在|1.1|ポールスミスの定番|Multi Stripe/マルチストライプ;Signature Stripe;Paul Smith Collection;PS Paul Smith;R.Newbold;Mini Cooper Paul Smith;Swirl',
+  'MARGARET HOWELL|その他|1970〜現在|1.1|マーガレットハウエルの定番|MHL.;リネンシャツ;ジャケット',
+  'WORKERS|その他|2000s〜現在|1|ワーカーズの定番|Officer Trousers;Fatigue Pants',
+  'FREEWHEELERS|その他|1990s〜現在|1.3|フリーホイーラーズのライン|Union Special Overalls;Great Lakes GMT. MFG.;Power-Wear',
+  // ---------------- アメリカのアウトドア・ワーク（追加）
+  'WOOLRICH|コート|1830〜現在|1.3|ウールリッチの定番|Arctic Parka/アークティックパーカ;Mountain Parka/マウンテンパーカ;Buffalo Check Shirt/バッファローチェック',
+  'Columbia|ジャケット|1938〜現在|1.1|コロンビアの定番|Bugaboo/バガブー;PFG;Whirlibird;Titanium',
+  'Golden Bear|ジャケット|1922〜現在|1.3|ゴールデンベアの定番|Varsity Jacket;Golden Bear Sportswear Made in USA',
+  // ---------------- サーフ
+  'Quiksilver|その他|1969〜現在|1.1|クイックシルバーの定番|Boardshorts/ボードショーツ;Echo Beach;Quiksilver 80s',
+  'BILLABONG|その他|1973〜現在|1|ビラボンの定番|Boardshorts;Billabong 80s',
+  'RIP CURL|その他|1969〜現在|1|リップカールの定番|Search;Wetsuit',
+  "O'NEILL|その他|1952〜現在|1|オニールの定番|Wetsuit;O'Neill 80s Jacket",
+  'Ocean Pacific|その他|1972〜現在|1.2|オーシャンパシフィックの定番|Corduroy Shorts/コーデュロイショーツ;OP 80s Tee',
+  'TOWN&COUNTRY|その他|1971〜現在|1.2|タウン&カントリーの定番|Da Bull/ダブル;T&C 80s Tee',
+  'LIGHTNING BOLT|その他|1971〜現在|1.2|ライトニングボルトの定番|Bolt Logo Tee',
+  'Hang Ten|その他|1960〜現在|1.1|ハンテンの定番|Feet Logo/足ロゴ;Hang Ten 70s',
+  'BURTON|その他|1977〜現在|1.1|バートンの定番|[ak]/AK;Burton Boards Tee;Burton 90s Jacket',
+  'Volcom|その他|1991〜現在|1|ボルコムの定番|Stone Logo/ストーンロゴ',
+  // ---------------- アメリカのカジュアル
+  'GAP|その他|1969〜現在|1.2|ギャップの定番（オールドギャップは人気）|Old Gap/オールドギャップ;Gap Logo Hoodie;Gap Arch Logo;Gap Denim 90s',
+  'OLD NAVY|その他|1994〜現在|1|オールドネイビーの定番|Old Navy 90s',
+  'TOMMY HILFIGER|その他|1985〜現在|1.2|トミーヒルフィガーの定番|Flag Logo/フラッグロゴ;Tommy Jeans 90s;Tommy Hilfiger Sailing;Tommy x Aaliyah',
+  'NAUTICA|その他|1983〜現在|1.2|ノーティカの定番|Nautica Competition;Nautica Challenge;リバーシブル ジャケット',
+  'CK CALVIN KLEIN|その他|1968〜現在|1.1|カルバンクラインの定番|CK Jeans 90s;CK One;Calvin Klein Underwear',
+  'GUESS|その他|1981〜現在|1.2|ゲスの定番|Guess Jeans 90s;Triangle Logo/トライアングルロゴ',
+  'DKNY|その他|1989〜現在|1|ダナキャランの定番|DKNY Jeans',
+  'Abercrombie & Fitch|その他|1892〜現在|1.1|アバクロの定番|Vintage Abercrombie;Moose Logo',
+  'HOLLISTER|その他|2000〜現在|1|ホリスターの定番|California Logo',
+  // ---------------- タグの年代（古着店での呼び方）
+  'Patagonia|その他|1973〜現在|1.4|パタゴニアのタグの年代|デカタグ;雪なしタグ;Rマーク タグ;Made in USA タグ',
+  'THE NORTH FACE|その他|1966〜現在|1.4|ノースフェイスのタグの年代|茶タグ;紺タグ;Made in USA タグ',
+  'Eddie Bauer|その他|1920〜現在|1.4|エディーバウアーのタグの年代|黒タグ;白タグ;Made in USA タグ',
+  // ---------------- SBダンク
+  'NIKE SB|その他|2002〜現在|1.6|SBダンクの有名なモデル|SB Dunk Low Paris;SB Dunk Low London;SB Dunk Low Freddy Krueger;SB Dunk Low Supreme White Cement;SB Dunk Low Supreme Black Cement;SB Dunk Low Supreme Stars;SB Dunk Low Stussy Cherry;SB Dunk Low De La Soul;SB Dunk High Wu-Tang;SB Dunk Low Red Lobster;SB Dunk Low Blue Lobster;SB Dunk Low Purple Lobster;SB Dunk Low Green Lobster;SB Dunk Low Yellow Lobster;SB Dunk Low Jarritos;SB Dunk Low Reese\'s;SB Dunk Low Jedi;SB Dunk Low Raygun;SB Dunk Low Unkle;SB Dunk Low Medicom;SB Dunk Low Pushead;SB Dunk Low Mummy;SB Dunk Low Night of Mischief;SB Dunk Low Street Hawker;SB Dunk Low Concepts;SB Dunk Low Pink Pig;SB Dunk Low Ishod Wair',
+];

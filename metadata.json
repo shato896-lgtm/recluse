@@ -1,0 +1,8 @@
+{
+  "name": "RECLUSE",
+  "description": "着なくなった服を撮影するだけで、AIサーチ×7,654ブランドの査定・回収データから最適な行き先（売る・直す・リメイク・譲る・回収）を提案するサステナブルファッションアプリ",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}

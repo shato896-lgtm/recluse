@@ -1,0 +1,51 @@
+// 小物の商品知識：メガネ・サングラス、帽子、ジュエリー・シルバー、婦人靴、財布・小物、スカーフ。書式は index.ts の説明どおり。
+export const G_ACCESSORY: string[] = [
+  // ---------------- メガネ・サングラス
+  'Ray-Ban|その他|1937〜現在|1.2|レイバンの定番（ボシュロム製のUSA時代は高値）|Wayfarer/ウェイファーラー@RB2140;New Wayfarer@RB2132;Clubmaster/クラブマスター@RB3016;Aviator/アビエーター@RB3025;Aviator Large Metal;Round Metal/ラウンドメタル@RB3447;Erika/エリカ@RB4171;Justin/ジャスティン@RB4165;Caravan/キャラバン@RB3136;Olympian;Balorama;Outdoorsman;Shooter;Hexagonal@RB3548;Jackie Ohh;Clubround@RB4246;Highstreet;Wayfarer Folding;Cats 5000;Predator;Traditionals;B&L Wayfarer USA/ボシュロム ウェイファーラー;B&L Aviator USA;B&L Clubmaster USA;B&L Olympian USA;B&L Gatsby;B&L Arista',
+  'OAKLEY|その他|1984〜現在|1.4|オークリーのサングラス（90s〜00sの復刻・ヴィンテージは高値）|Frogskins/フロッグスキン;Holbrook/ホルブルック;Radar/レーダー;Radar EV;Jawbreaker;Juliet/ジュリエット;X-Metal;Eye Jacket/アイジャケット;Gascan/ガスカン;Flak Jacket/フラックジャケット;Flak 2.0;Sub Zero;Mumbo;Over the Top;Romeo;Penny;Half Jacket;M Frame/Mフレーム;Pro M Frame;Razor Blades;Blades;Zeros;Racing Jacket;Straight Jacket;Minute;Fives;Square Wire;Splice;Jupiter;Valve;Sutro;Kato;Encoder;Plantaris;Eyeshade;Medusa;Hijinx;Wisdom;Crosshair;Badman;Monster Dog',
+  'OLIVER PEOPLES|その他|1987〜現在|1.2|オリバーピープルズの定番|O\'Malley/オマリー;Gregory Peck/グレゴリーペック;Sheldrake/シェルドレイク;Cary Grant;Finley;Riley;Op-505;Fairmont;Coleridge;Sir O\'Malley;Mp-2',
+  'MOSCOT|その他|1915〜現在|1.2|モスコットの定番|Lemtosh/レムトッシュ;Miltzen/ミルゼン;Zev;Yukel;Gelt;Dahven;Frankie;Vilda;Nebb;Grunya',
+  'Persol|その他|1917〜現在|1.2|ペルソールの定番|649;714 Steve McQueen;3019;0PO3092;Ratti/ラッティ',
+  'American Optical|その他|1940s〜1980s|1.5|アメリカンオプティカルの定番（米軍ヴィンテージ）|Pilot/パイロット;Original Pilot;Saratoga;Sirmont',
+  'GENTLE MONSTER|その他|2011〜現在|1|ジェントルモンスターの定番|Lang;Jennie Collaboration',
+  'CHANEL|その他|1990s〜現在|1.3|シャネルのサングラス|ココマーク サングラス;チェーン サングラス;パール サングラス;キルティング サングラス',
+  'TOM FORD|その他|2005〜現在|1.2|トムフォードのサングラス|Snowdon/スノードン;Henry;Cary;Whitney;Nicoletta;Jennifer;Fausto',
+  // ---------------- 帽子
+  'NEW ERA|その他|1920〜現在|1.1|ニューエラの定番の形|59FIFTY/5950;9FIFTY;9FORTY;9TWENTY;39THIRTY;Low Profile 59FIFTY;Golfer;Bucket-01;Casual Classic;Trapper;Cuff Knit;MLB Authentic;World Series パッチ;Cooperstown;Side Patch;Pinwheel;Snapback 90s;Diamond Era;ヴィンテージ Made in USA',
+  'Kangol|その他|1938〜現在|1.1|カンゴールの定番|504;507;Tropic 504;Bermuda Casual;Bermuda Bucket;Furgora Casual;Wool Flexfit;Spitfire;Tropic Ventair;Washed Bucket',
+  'BORSALINO|その他|1857〜現在|1.2|ボルサリーノの定番|Alessandria/アレッサンドリア;Marengo;Panama Quito/パナマ;Panama Montecristi;フェドラ;トリルビー',
+  'STETSON|その他|1865〜現在|1.2|ステットソンの定番|Open Road/オープンロード;Stratoliner;Temple;Whippet;Cowboy Hat/カウボーイハット;Royal Deluxe;Skyline',
+  'HELEN KAMINSKI|その他|1983〜現在|1.2|ヘレンカミンスキーの定番|Provence 8/プロバンス8;Provence 10;Provence 12',
+  'CA4LA|その他|1997〜現在|1|カシラの定番|ハンチング;バケットハット;ニットキャップ;中折れハット',
+  'Lock & Co. Hatters|その他|1676〜現在|1.3|ロックアンドコーの定番|Coke/Bowler;Fedora;Flat Cap;Panama',
+  // ---------------- ジュエリー・シルバー
+  "goro's|その他|1971〜現在|1.6|ゴローズの定番（偽物が非常に多い。購入店・刻印を確認）|フェザー/Feather;特大フェザー;金縄フェザー;金メタル フェザー;上金フェザー;イーグルヘッド;イーグル 先金;平打ちリング;ウォレット ロングウォレット;ビーズ;メディスンホイール;バングル;ターコイズ;スカル",
+  'CHROME HEARTS|その他|1988〜現在|1.5|クロムハーツのシルバー（偽物が非常に多い）|ダガー ペンダント;CHプラス;クロス ベイビー ファット;フローラルクロス;セメタリーリング;キーパーリング;スクロールバンドリング;フォーエバーリング;スペーサーリング;ダガーリング;ベイビーファット チャーム;ペーパーチェーン;ツイストチェーン;ボールチェーン;ファンシーチェーン;ロールチェーン;IDブレスレット ダガー;Wave Wallet;Joey Wallet;Rec F Zip Wallet;Single Fold Wallet;CH Plus ピアス;スター ピアス;フーディー;ホースシュー パーカー;ネイビー パーカー;マッティボーイ;Cemetery Cross Tee;トラッカーキャップ',
+  'TIFFANY & Co.|その他|1837〜現在|1.3|ティファニーの定番|Open Heart/オープンハート;Return to Tiffany/リターントゥティファニー;Heart Tag;Bean/ビーン;T Wire/Tワイヤー;T Smile/Tスマイル;Atlas/アトラス;Hard Wear/ハードウェア;Knot;Lock;Infinity;Victoria;Elsa Peretti Diamonds by the Yard;Teardrop;Bone Cuff/ボーンカフ;1837;Somerset;Paloma Picasso Olive Leaf;Setting エンゲージリング;Harmony',
+  'Cartier|その他|1847〜現在|1.3|カルティエの定番|Love Bracelet/ラブブレス;Love Ring/ラブリング;Juste un Clou/ジュストアンクル;Trinity/トリニティ;Panthère;C de Cartier;Clash de Cartier;Santos;Tank;Ballon Bleu;Must de Cartier;Caresse d\'Orchidées',
+  'Van Cleef & Arpels|その他|1906〜現在|1.4|ヴァンクリーフの定番|Alhambra/アルハンブラ;Vintage Alhambra;Sweet Alhambra;Magic Alhambra;Perlée;Frivole;Lucky Animals',
+  'BVLGARI|その他|1884〜現在|1.3|ブルガリの定番|B.zero1/ビーゼロワン;Serpenti/セルペンティ;Diva\'s Dream;Bulgari Bulgari;Fiorever;Parentesi;Tubogas',
+  'GEORG JENSEN|その他|1904〜現在|1.3|ジョージジェンセンの定番|イヤーペンダント;イヤーブローチ;Daisy;Moonlight Grapes;Fusion;Vivianna;Magic',
+  'HERMES|その他|1837〜現在|1.3|エルメスのジュエリー・小物|Chaîne d\'Ancre/シェーヌダンクル;Kelly Bracelet;Clic H;Collier de Chien/コリエドシアン;Pop H;Twilly/ツイリー;Carré 90/カレ90;Carré 70;Losange;Petit H;Rodeo Charm/ロデオ;Ex-Libris;Brides de Gala;Grand Apparat;Cheval Turc;Les Cavaliers d\'Or;Jungle Love;Mors à la Conétable;Les Clés;Tigre Royal;Della Cavalleria;Pierres d\'Orient et d\'Occident;Space Derby;Cliquetis;Les Voitures à Transformation;Eperon d\'Or',
+  'BILL WALL LEATHER|その他|1990s〜現在|1.3|ビルウォールレザーの定番|スカルリング;ウォレット',
+  'GABORATORY|その他|1990s〜現在|1.3|ガボラトリーの定番|スカルリング;ボールチェーン;Gabor シルバー',
+  'INDIAN JEWELRY|その他|1920s〜現在|1.4|インディアンジュエリー（作家・年代で大きく違う）|Navajo Bangle/ナバホバングル;Zuni Inlay/ズニ インレイ;Zuni Needlepoint;Zuni Petit Point;Hopi Overlay/ホピ オーバーレイ;Squash Blossom/スカッシュブロッサム;Concho Belt/コンチョベルト;Fred Harvey Era/フレッドハーベイ;Turquoise Ring;Larry Smith;Sunshine Reeves;Harvey Mace;Kirk Smith;Arnold Goodluck;Perry Shorty;Calvin Martinez',
+  'STAR JEWELRY|その他|1946〜現在|1|スタージュエリーの定番|ミステリアスハート;クロッシングスター;ムーンセッティング',
+  '4℃|その他|1972〜現在|1|ヨンドシーの定番|ハート ネックレス;ペアリング',
+  // ---------------- 婦人靴
+  'Christian Louboutin|その他|1991〜現在|1.2|ルブタンの定番（レッドソール）|So Kate;Pigalle;Pigalle Follies;Iriza;Kate 100;Simple Pump;Louis スニーカー;Seavaste;Vieira',
+  'JIMMY CHOO|その他|1996〜現在|1.1|ジミーチュウの定番|Romy;Anouk;Love;Bing;Diamond スニーカー',
+  'Manolo Blahnik|その他|1970s〜現在|1.2|マノロブラニクの定番|Hangisi/ハンギシ;BB Pump;Maysale;Carolyne',
+  'Roger Vivier|その他|1937〜現在|1.2|ロジェヴィヴィエの定番|Belle Vivier;Viv\' Skate;Très Vivier;Pilgrim Buckle',
+  'SALVATORE FERRAGAMO|その他|1927〜現在|1.1|フェラガモの定番|Vara/ヴァラ;Vara Bow;Gancini;Viva',
+  'repetto|その他|1947〜現在|1.1|レペットの定番|Cendrillon/サンドリオン;Camille;Zizi;Michael;BB',
+  "TOD'S|その他|1979〜現在|1.1|トッズの定番|Gommino/ゴンミーニ;Double T;Timeless",
+  // ---------------- 財布・小物
+  'LOUIS VUITTON|その他|1980s〜現在|1.2|ヴィトンの財布・小物|Zippy Wallet/ジッピーウォレット;Zippy Organizer;Portefeuille Sarah/サラ;Portefeuille Brazza;Portefeuille Victorine;Portefeuille Emilie;Portefeuille Clémence;Portefeuille Josephine;Portefeuille Multiple/ミュルティプル;Pocket Organizer/ポケットオーガナイザー;Porte Monnaie Rond;Coin Card Holder;Key Pouch/ポシェットクレ;Multicles 6/ミュルティクレ;Mini Pochette Accessoires;Agenda PM/アジェンダ;Ceinture LV Initiales/LVイニシャル ベルト;Monogram Bandeau;Logomania Scarf;Bracelet Keep It',
+  'GUCCI|その他|1990s〜現在|1.1|グッチの財布・小物|GG Marmont Wallet;GG Marmont Belt/GGベルト;Ophidia Wallet;Interlocking G Ring;Horsebit Loafer/ホースビットローファー;Princetown;Jordaan;Brixton;Ace Sneaker;Rhyton;Screener',
+  'PRADA|その他|1990s〜現在|1.1|プラダの財布・小物|Saffiano Wallet/サフィアーノ;Saffiano Card Case;Vitello Wallet;Tessuto Pouch;Monolith Loafer;Americas Cup スニーカー;Cloudbust;Re-Nylon Bucket Hat',
+  'BURBERRY|その他|1990s〜現在|1.1|バーバリーの小物|Cashmere Check Scarf/カシミヤ チェックマフラー;Giant Check Scarf;Classic Check Scarf;Vintage Check Bucket Hat;Nova Check 小物',
+  // ---------------- スカーフ・マフラー
+  'JOHNSTONS OF ELGIN|その他|1797〜現在|1.1|ジョンストンズの定番|Cashmere Stole/カシミヤ大判ストール;Cashmere Scarf;Tartan Scarf;Merino Scarf',
+  'ACNE STUDIOS|その他|2000s〜現在|1.1|アクネの小物|Canada Scarf/カナダ スカーフ;Canada New;Face Beanie',
+];

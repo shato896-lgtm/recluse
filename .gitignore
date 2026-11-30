@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.log
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
+.claude/
+
+# 取得キャッシュ・テスト出力・ローカル提出用素材（AI Studio インポート軽量化）
+data/sources/
+data/test-results/
+demo-video/
+slides/
+IMG_3332.png

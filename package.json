@@ -1,0 +1,33 @@
+{
+  "name": "recluse",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "start": "node --env-file-if-exists=.env.local server/server.mjs",
+    "typecheck": "tsc -b",
+    "brands:fetch": "node scripts/brands/fetch-sources.mjs",
+    "brands:ebay": "node --env-file-if-exists=.env.local scripts/brands/import-ebay.mjs",
+    "brands:build": "node scripts/brands/build-db.mjs"
+  },
+  "dependencies": {
+    "leaflet": "^1.9.4",
+    "lucide-react": "^1.73.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/leaflet": "^1.9.12",
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "@vitejs/plugin-react": "4.3.4",
+    "typescript": "5.6.3",
+    "vite": "5.4.11"
+  }
+}
